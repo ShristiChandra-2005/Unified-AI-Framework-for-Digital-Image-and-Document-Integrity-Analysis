@@ -427,7 +427,7 @@ def render_footer() -> None:
             <div><b>VeriShield AI</b></div>
             <div>Enterprise Digital Fraud Detection & Integrity Platform</div>
             <div>
-                Version 1.0 | Developed by <b>Shristi Chandra</b> |
+                Version 1.0 | Developed by <b>Shristi Chandra , Swati , Deepa , Ananya </b> |
                 B.Tech CSE-AI, IGDTUW | 2026
             </div>
         </div>
