@@ -411,7 +411,7 @@ def render_sidebar() -> None:
                 <b>VeriShield AI</b><br>
                 <span style="color:#CBD5E1;font-size:0.78rem;">
                     Version 1.0<br>
-                    Developed by <b>Shristi Chandra</b><br>
+                    Developed by <b>Shristi, Swati, Deepa, Ananya </b><br>
                     B.Tech CSE-AI, IGDTUW
                 </span>
             </div>
